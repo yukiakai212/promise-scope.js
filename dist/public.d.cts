@@ -34,4 +34,4 @@ declare class AlreadySettledError extends Error {
     constructor();
 }
 
-export { AbortedError, AlreadyAbortedError, AlreadySettledError, type ScopedContext, type ScopedOptions, ScopedPromise, TimeoutError };
+export { AbortedError, AlreadyAbortedError, AlreadySettledError, type ScopedContext, type ScopedOptions, ScopedPromise, type ScopedStack, TimeoutError };
