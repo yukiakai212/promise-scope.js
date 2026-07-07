@@ -7,6 +7,6 @@ on:
 
 jobs:
   publish-package:
-    uses: yukiakai212/actions/.github/workflows/publish-package.yml@v1
+    uses: yukiakai212/actions/.github/workflows/publish-package.yml@main
 
     secrets: inherit
