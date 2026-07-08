@@ -1,0 +1,19 @@
+{
+  "latest": null,
+  "versions": {
+    "dev": {
+      "version": "dev",
+      "title": "dev",
+      "date": "2026-07-08",
+      "group": "dev",
+      "cleanupStrategy": "group-replace"
+    },
+    "1.0.2": {
+      "version": "1.0.2",
+      "title": "1.0.2",
+      "date": "2026-07-08",
+      "group": null,
+      "cleanupStrategy": "none"
+    }
+  }
+}
