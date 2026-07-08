@@ -7,6 +7,13 @@
       "date": "2026-07-07",
       "group": "release",
       "cleanupStrategy": "none"
+    },
+    "dev": {
+      "version": "dev",
+      "title": "dev",
+      "date": "2026-07-08",
+      "group": "dev",
+      "cleanupStrategy": "group-replace"
     }
   }
 }
