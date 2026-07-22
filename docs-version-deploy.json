@@ -1,5 +1,5 @@
 {
-  "latest": "1.0.2",
+  "latest": "1.0.6",
   "versions": {
     "1.0.2": {
       "version": "1.0.2",
@@ -14,6 +14,13 @@
       "date": "2026-07-22",
       "group": "dev",
       "cleanupStrategy": "group-replace"
+    },
+    "1.0.6": {
+      "version": "1.0.6",
+      "title": "1.0.6",
+      "date": "2026-07-22",
+      "group": "release",
+      "cleanupStrategy": "none"
     }
   }
 }
